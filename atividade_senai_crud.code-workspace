@@ -1,0 +1,32 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/bin"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/Contexts"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/Controllers"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/Models"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/obj"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/obj/Debug"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/Properties"
+		},
+		{
+			"path": "../Users/PC/Downloads/atividade_senai_crud/Repositories"
+		}
+	],
+	"settings": {}
+}
